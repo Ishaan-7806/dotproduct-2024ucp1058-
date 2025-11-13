@@ -10,4 +10,4 @@ result = np.dot(A, B)
 print(f"Vector A: {A}")
 print(f"Vector B: {B}")
 print(f"Dot Product : {result}")
-#nothing to change 
+print("Akash's contribution")
